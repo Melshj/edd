@@ -38,7 +38,7 @@
   "BTCUSDT|1h|bias": "none",
   "BTCUSDT|1d|div": "none",
   "ETHUSDT|1h|bias": "none",
-  "ETHUSDT|1d|div": "long",
+  "ETHUSDT|1d|div": "none",
   "SOLUSDT|1h|bias": "none",
   "SOLUSDT|1d|div": "none",
   "BNBUSDT|1h|bias": "none",
@@ -58,7 +58,7 @@
   "SUIUSDT|1h|bias": "none",
   "SUIUSDT|1d|div": "none",
   "PEPEUSDT|1h|bias": "none",
-  "PEPEUSDT|1d|div": "long",
+  "PEPEUSDT|1d|div": "none",
   "open_trades": [
     {
       "id": "ADAUSDT|4h|2026-08-17 16:09:40",
